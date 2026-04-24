@@ -6,6 +6,10 @@ $? -- previous command success or failure
 $# -- no of arguments
 $@ -- all arguments
 
+when you wanna store command o/p in variable:
+
+Hostname=$(hostname)
+
 Automate the script at particular time:
 
 at 12:05 am 
